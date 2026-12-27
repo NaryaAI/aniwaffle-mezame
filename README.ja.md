@@ -6,7 +6,7 @@
 
 ![あいさつする狐耳の神社の守り人。ことばに合わせて口と目と表情が動きます](docs/hello-ja.webp)
 
-**[mezame.aniwaffle.com](https://mezame.aniwaffle.com/) ですぐに試せます。** 下の手順で、自分のパソコンでも動かせます。どちらも自分の鍵を使います。すぐに話せるキャラクターが26人入っていて（日本語と英語）、あいさつは鍵がなくても聞けます。
+**[mezame.aniwaffle.com](https://mezame.aniwaffle.com/?utm_source=github&utm_medium=referral&utm_campaign=integration-mezame-ja) ですぐに試せます。** 下の手順で、自分のパソコンでも動かせます。どちらも自分の鍵を使います。すぐに話せるキャラクターが26人入っていて（日本語と英語）、あいさつは鍵がなくても聞けます。
 
 ![トップページ。ポスターと、自分の絵を入れるボタン](docs/home-ja.webp)
 
@@ -34,7 +34,7 @@ cd aniwaffle-mezame
 
 | 鍵 | 役割 | 必要なとき |
 | --- | --- | --- |
-| [Aniwaffle](https://aniwaffle.com/app/keys) | キャラクターの声、新しい声のデザイン | 会話 |
+| [Aniwaffle](https://aniwaffle.com/app/keys?utm_source=github&utm_medium=referral&utm_campaign=integration-mezame-ja) | キャラクターの声、新しい声のデザイン | 会話 |
 | [OpenAI](https://platform.openai.com/api-keys) | 返事を考える | 会話 |
 | [Deepgram](https://console.deepgram.com/) | あなたの声を文字にする | 声での会話（なくても文字で話せます） |
 | [Gemini](https://aistudio.google.com/apikey) | 追加した絵を見て、表情を描く | 自分の絵（1人あたり約0.3ドル） |

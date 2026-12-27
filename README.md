@@ -6,7 +6,7 @@
 
 ![A fox-eared shrine guardian says hello: her mouth, eyes and expression move with the words](docs/hello-en.webp)
 
-**Try it at [mezame.aniwaffle.com](https://mezame.aniwaffle.com/)**, or run it on your own computer as described below. Both work with your own keys. 26 ready-made characters are included, in Japanese and English, and you can hear them say hello without any key.
+**Try it at [mezame.aniwaffle.com](https://mezame.aniwaffle.com/?utm_source=github&utm_medium=referral&utm_campaign=integration-mezame-en)**, or run it on your own computer as described below. Both work with your own keys. 26 ready-made characters are included, in Japanese and English, and you can hear them say hello without any key.
 
 ![The front page: her poster, and a button to bring your own picture](docs/home-en.webp)
 
@@ -34,7 +34,7 @@ Then open **http://localhost:8790** and add your keys under **Settings**. The pa
 
 | Key | What it does | Needed for |
 | --- | --- | --- |
-| [Aniwaffle](https://aniwaffle.com/app/keys) | speaks, and designs new voices | talking |
+| [Aniwaffle](https://aniwaffle.com/app/keys?utm_source=github&utm_medium=referral&utm_campaign=integration-mezame-en) | speaks, and designs new voices | talking |
 | [OpenAI](https://platform.openai.com/api-keys) | thinks of the replies | talking |
 | [Deepgram](https://console.deepgram.com/) | turns your speech into text | talking out loud; without it you can type |
 | [Gemini](https://aistudio.google.com/apikey) | looks at a picture you add and draws the expressions | your own pictures, about $0.30 each |
